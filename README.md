@@ -1,1 +1,35 @@
-# anti_dianxian_WeChat_programe
+# 抗癫痫报警微信小程序
+
+面向癫痫发作场景的微信小程序：支持手动触发异常报警、蓝牙配对、生理信号（心电）波形显示、被检测人定位与发作记录日志。
+
+## 技术栈
+
+- 微信小程序原生框架（WXML / WXSS / JavaScript）
+- 微信定位接口、Canvas 波形绘制、蓝牙接口
+- 腾讯地图 JSSDK
+
+## 功能页面
+
+- 首页：触发异常报警、蓝牙配对、生理信号显示、获取位置
+- 日志：发作与报警记录
+- 地图：被检测人位置记录
+- 设置：参数与开关
+- 心电图：Canvas 绘制生理信号波形
+
+## 目录结构
+
+```
+├── miniprogram-7/
+│   ├── pages/        # index / logs / map / settings / ecg
+│   ├── utils/
+│   ├── app.js / app.json / app.wxss
+│   └── project.config.json
+```
+
+## 运行
+
+使用微信开发者工具导入 `miniprogram-7` 目录，填入自己的小程序 AppID 后预览。
+
+## 说明
+
+课程设计项目，定位与生理信号数据仅用于本地演示，不涉及真实医疗诊断。
